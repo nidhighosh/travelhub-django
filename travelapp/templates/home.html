@@ -1,0 +1,35 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Home | TravelHub{% endblock %}
+
+{% block content %}
+<style>
+  .hero {
+    background-image: url("{% static 'images/mountain.png' %}");
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+  }
+
+  .overlay {
+    background: rgba(0, 0, 0, 0.5);
+    padding: 2rem;
+    border-radius: 10px;
+  }
+</style>
+
+<!-- Hero Section -->
+<div class="hero">
+  <div class="overlay">
+    <h1>Welcome to TravelHub!</h1>
+    <p>Explore mountains, beaches, and more!</p>
+  </div>
+</div>
+{% endblock %}

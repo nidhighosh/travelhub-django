@@ -1,0 +1,39 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Explore | TravelHub{% endblock %}
+
+{% block content %}
+<!-- Dark background container -->
+<div style="background-color: #343a40; color: white;">
+  <div class="container text-center py-5">
+    <h1 class="mb-4">Impressive Travel Experience</h1>
+    <p class="mb-5">Choose your perfect getaway — mountain hikes, cherry blossom trails, or dazzling cityscapes.</p>
+
+    <div class="row justify-content-center g-4">
+
+      <!-- Card 1 -->
+      <div class="col-md-4">
+        <img src="{% static 'images/mountain1.png' %}" alt="Mountain" class="img-fluid rounded shadow">
+        <h5 class="mt-3 fw-bold text-white">Mountain Escape</h5>
+        <p>Wander through peaceful green hills and breathe in nature's calm.</p>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-md-4">
+        <img src="{% static 'images/cherry.png' %}" alt="Cherry Blossom" class="img-fluid rounded shadow">
+        <h5 class="mt-3 fw-bold text-white">Cherry Blossom Trails</h5>
+        <p>Stroll through peaceful gardens filled with pink cherry blossoms.</p>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-md-4">
+        <img src="{% static 'images/city.png' %}" alt="City" class="img-fluid rounded shadow">
+        <h5 class="mt-3 fw-bold text-white">City Lights</h5>
+        <p>Explore vibrant cities full of lights, culture, and energy.</p>
+      </div>
+
+    </div>
+  </div>
+</div>
+{% endblock %}
